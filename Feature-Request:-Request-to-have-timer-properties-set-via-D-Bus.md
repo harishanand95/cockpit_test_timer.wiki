@@ -19,4 +19,4 @@ Instead properties like `TimersMonotonic` and `TimersCalendar` could be set via 
 
 The .timer file gets `[Timer]` parameters like `OnCalendar=weekly`, `OnCalendar=daily`, `OnBootSec=10min`, `OnUnitInactiveSec=1h`, `AccuracySec=1h` mentioned in it. 
 
-It would be nice to have these parameter values can be set via dbus through a method.
+It would be nice to have these parameter values set via dbus through a method.
