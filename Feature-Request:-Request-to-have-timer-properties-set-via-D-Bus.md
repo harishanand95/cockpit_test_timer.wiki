@@ -15,7 +15,7 @@ Fedora 23
 
 Currently timer properties like TimersMonotonic, TimersCalendar cannot be set via dbus. 
 Current method for setting timer involves creating a `.timer` file with all the required properties mentioned in it.
-Instead it would be better to have some properties like `TimersCalendar` and `TimersMonotonic` take values via dbus after connecting to that timer interface.
+Instead it would be better to have some properties like `TimersCalendar` and `TimersMonotonic` take values via D-Bus after connecting to that timer interface.
 
  **An example case for TimersCalendar Property** : 
 
