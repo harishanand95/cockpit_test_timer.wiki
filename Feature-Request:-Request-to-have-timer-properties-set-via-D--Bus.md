@@ -23,7 +23,7 @@ A function like `SetCalendar()` that takes 1st parameter as `"OnCalendar"` and 2
 
  **An example case for TimersMonotonic Property** : 
 
-A function like `SetBootUsec()` that takes an integer input (in usec) like for example `900000000`.
+A function like `SetBootUsec()` that takes an integer input (in usec) like for example `900000000` for 15min.
 
 
 It would be nice to have some of these parameters (esp calendar and OnBootUsec) to be set via dbus through a method.
