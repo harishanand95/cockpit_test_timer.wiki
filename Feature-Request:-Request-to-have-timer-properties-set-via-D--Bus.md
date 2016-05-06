@@ -15,18 +15,17 @@ Fedora 23
 
 Currently timer properties like TimersMonotonic, TimersCalendar cannot be set via dbus. 
 Current method for setting timer involves creating a `.timer` file with all the required properties mentioned in it.
-Instead it would be better to have some properties like `TimersCalendar` and `TimersMonotonic` take values via D-Bus after connecting to that timer interface.
+Instead it would be better to have some properties like `TimersCalendar` and `TimersMonotonic` take values via D-Bus after connecting to that timer's DBus interface.
 
  **An example case for TimersCalendar Property** : 
 
-A function like `SetCalendar()` that takes 1st parameter as `"OnCalendar"` and 2nd parameter like `"daily"`, `"weekly"` etc to set Timer's calendar property.
+ The function `SetCalendar()` takes 1st parameter as `"OnCalendar"` and 2nd parameter like `"daily"`, `"weekly"` and like wise to set Timer's calendar property.
 
  **An example case for TimersMonotonic Property** : 
 
-A function like `SetBootUsec()` that takes an integer input (in usec) like for example `900000000` for 15min.
+The function `SetBootUsec()` takes an integer input (in usec) like for example `900000000` for 15mins.
 
+Having some timer properties (esp calendar and OnBootUsec) to be set via dbus through a method would help both developers and users.
 
-It would be nice to have some of these parameters (esp calendar and OnBootUsec) to be set via dbus through a method.
-
-Use Case:
- I will be developing timer support for cockpit. Approach I have now is to create .timer files with hard coded parameter values. It would be nice to have a methods in D-Bus that sets possibly calendar and OnBootUsec value.
+**Use Case**:
+ I will be developing timer support for cockpit. Approach I have now is to create .timer files with hard coded parameter values. It would be nice to have few methods in D-Bus that sets possibly calendar and OnBootUsec value.
